@@ -13,9 +13,12 @@ curl -fsSL https://cdn.jsdelivr.net/gh/wukongdaily/diy-nas-onescript@c2093763057
 ```
 ### 上述的sh脚本，由于存在cdn缓存，因此我会定期按照git的哈希值更新这条命令。因此各位务必从wiki页面复制
 
+## 执行效果截图
 
 
 
+
+<img src="https://github.com/wukongdaily/diy-nas-onescript/assets/143675923/8451a7b5-267e-411e-b47d-d3f00f882397" width="45%">
 
 
 
