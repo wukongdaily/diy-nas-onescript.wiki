@@ -8,7 +8,7 @@
 
 
 ```
-curl -fsSL https://cdn.jsdelivr.net/gh/wukongdaily/diy-nas-onescript@0886d596c24facc0fd79fea1fd63ca795d82da92/shell/diy.sh -o diy.sh && chmod +x diy.sh && ./diy.sh
+curl -fsSL https://cdn.jsdelivr.net/gh/wukongdaily/diy-nas-onescript@dfd259be4b3bccf6acc9cf13f81cc5d1f3ddf6ab/shell/diy.sh -o diy.sh && chmod +x diy.sh && ./diy.sh
 
 
 ```
