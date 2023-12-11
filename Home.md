@@ -18,8 +18,8 @@ curl -fsSL https://cdn.jsdelivr.net/gh/wukongdaily/diy-nas-onescript@3150673dea8
 
 
 
+![FinalShell 4 3 0 6 2023-12-11 09-39-21](https://github.com/wukongdaily/diy-nas-onescript/assets/143675923/be5bc400-9f0b-4062-a60f-4551512b63d8)
 
-![123](https://github.com/wukongdaily/diy-nas-onescript/assets/143675923/d14ff983-d19d-45e9-ad67-fb08f034b276)
 
 
 
