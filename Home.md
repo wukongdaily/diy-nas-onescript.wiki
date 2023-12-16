@@ -8,7 +8,7 @@
 
 
 ```
-curl -fsSL https://cdn.jsdelivr.net/gh/wukongdaily/diy-nas-onescript@efdf7a012fb62fc7ca27c19a80a5c9798a27aab8/shell/diy.sh -o diy.sh && chmod +x diy.sh && ./diy.sh
+curl -fsSL https://cdn.jsdelivr.net/gh/wukongdaily/diy-nas-onescript@42bd60b611d752538f13e961b071da309d3226db/shell/diy.sh -o diy.sh && chmod +x diy.sh && ./diy.sh
 ```
 ### 上述的sh脚本，由于存在cdn缓存，因此我会定期按照git的哈希值更新这条命令。因此各位务必从wiki页面复制
 
